@@ -1,0 +1,19 @@
+Compress
+Copyright (c) 2026 Harsh Sinha. All rights reserved.
+
+Permission is granted to visitors to load, cache and run the published
+Compress website in a browser for its intended purpose, including processing
+their own media for personal or commercial use. Users retain their rights
+in their media and outputs.
+
+No additional permission is granted to copy, modify, redistribute, sell,
+sublicense or host the original software, artwork or branding without
+prior written permission from the copyright holder, except as allowed
+by applicable law.
+
+This notice covers only original Compress materials. Third-party components
+remain under their respective licenses, which take precedence for those
+components. See the third-party notices provided with the website.
+
+The software is provided as is, without warranty, to the extent permitted
+by applicable law.

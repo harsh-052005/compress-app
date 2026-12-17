@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:"static/chunks/app/not-found-cd5bee0ae9b5c2b4.js"
+5:I[8500,["345","$4"],""]
+a:I[484,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[484,[],"$d"]
+10:"MetadataBoundary"
+11:I[484,[],"$10"]
+13:I[7123,[],"default",1]
+:HL["/compress-app/_next/static/media/f20413121289ba8f-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/compress-app/_next/static/css/d29287a2f16d1fab.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"section","t":"d","k":"privacy","s":["_not-found","_global-error","convert","icon.svg","images","videos"]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","privacy",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/compress-app/_next/static/css/d29287a2f16d1fab.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__className_97eb01","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{document.documentElement.dataset.theme=localStorage.theme||'system'}catch{}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"subtitle","children":["$","$L5",null,{"href":"/","children":"Return to Compress"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"S9OF_vukJiIgv3s9RjzAm"}
+14:"static/chunks/758-fb64873dae800369.js"
+15:"static/chunks/854-ae6a77c229a0547f.js"
+16:"static/chunks/app/%5Bsection%5D/page-a5173bfa4b66237c.js"
+17:I[6313,["758","$14","854","$15","910","$16"],"default"]
+7:C
+9:["$","$L17",null,{"panel":"Privacy"}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+18:I[6869,[],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Privacy · Compress"}],["$","meta","1",{"name":"description","content":"Reduce file size and convert photos and videos locally in your browser."}],["$","link","2",{"rel":"icon","href":"/compress-app/icon.svg?976b0bdf71fe6195","type":"image/svg+xml","sizes":"any"}],["$","$L18","3",{}]]

@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:"static/chunks/app/not-found-cd5bee0ae9b5c2b4.js"
+5:I[8500,["345","$4"],""]
+c:"static/chunks/758-fb64873dae800369.js"
+d:"static/chunks/854-ae6a77c229a0547f.js"
+e:"static/chunks/app/%5Bsection%5D/page-a5173bfa4b66237c.js"
+f:I[6313,["758","$c","854","$d","910","$e"],"default"]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+18:I[6869,[],"IconMark"]
+:HL["/compress-app/_next/static/css/d29287a2f16d1fab.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"panel":"Guest account"}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"section","t":"d","k":"account","s":["_not-found","_global-error","convert","icon.svg","images","videos"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/compress-app/_next/static/css/d29287a2f16d1fab.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__className_97eb01","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{document.documentElement.dataset.theme=localStorage.theme||'system'}catch{}"}}],["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"subtitle","children":["$","$L5",null,{"href":"/","children":"Return to Compress"}]}]]}],[]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Guest account · Compress"}],["$","meta","1",{"name":"description","content":"Reduce file size and convert photos and videos locally in your browser."}],["$","link","2",{"rel":"icon","href":"/compress-app/icon.svg?976b0bdf71fe6195","type":"image/svg+xml","sizes":"any"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$7"}},"u":"$@1a","b":"S9OF_vukJiIgv3s9RjzAm"}
+12:null
+7:300
+1a:true
+7:C
+9:"$undefined"
+6:"$undefined"
+19:"$undefined"
+13:"$undefined"

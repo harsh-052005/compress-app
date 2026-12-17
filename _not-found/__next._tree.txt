@@ -1,0 +1,5 @@
+:HL["/compress-app/_next/static/media/f20413121289ba8f-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/compress-app/_next/static/css/d29287a2f16d1fab.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"S9OF_vukJiIgv3s9RjzAm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
